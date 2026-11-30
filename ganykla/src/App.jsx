@@ -52,7 +52,6 @@ export default function App() {
     };
 
     const perbegimas = (id, gardas) => {
-
         if (gardas === 'avide') {
             setGanykla(g => [...g, { id: id, kind: 'sheep' && id.includes('A') ? 'sheep' : 'cow', gardas: 'karvide' }]);
             setGanykla(g => g.filter(g => g.gardas === 'avide' ? g.id !== id : g));
@@ -60,7 +59,6 @@ export default function App() {
             setGanykla(g => [...g, { id: id, kind: 'cow' && id.includes('K') ? 'cow' : 'sheep', gardas: 'avide' }]);
             setGanykla(g => g.filter(g => g.gardas === 'karvide' ? g.id !== id : g));
         };
-
     };
 
     return (
