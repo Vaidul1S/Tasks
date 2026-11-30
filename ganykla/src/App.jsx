@@ -66,7 +66,7 @@ export default function App() {
     return (
         <div className="app">
             <header className="app-header">
-                <h2>Sveiki, atvykę į ganyklą.</h2>
+                <h2>Sveiki, atvykę į Ganyklą.</h2>
                 <div className="ganykla">
 
                     <div>

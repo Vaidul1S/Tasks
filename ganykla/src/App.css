@@ -42,7 +42,7 @@ body {
   border: black 2px dashed;
   border-radius: 3px;
   width: 700px;
-  height: 60vh;
+  height: 65vh;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -53,7 +53,7 @@ body {
   border: black 2px dashed;
   border-radius: 3px;
   width: 700px;
-  height: 60vh;
+  height: 65vh;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
