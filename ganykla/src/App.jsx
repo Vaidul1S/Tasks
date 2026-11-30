@@ -35,7 +35,7 @@ export default function App() {
                 id: 'A' + rand(1000000, 9999999),
                 gardas: 'avide',
                 kind: 'sheep'
-            }]);
+            }]);       
         }
 
         for (let i = 0; i < rand(5, 20); i++) {
