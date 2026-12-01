@@ -71,7 +71,8 @@ export default function App() {
                         <h4>Avidės</h4>
                         <div className="sheeps">
                             {
-                                ganykla.map(g => g.gardas === 'avide' ? <Avis key={g.id} id={g.id} perbegimas={perbegimas} kind={g.kind} gardas={g.gardas} /> : null)
+                                ganykla.map(g => g.gardas === 'avide' ? 
+                                <Avis key={g.id} id={g.id} perbegimas={perbegimas} kind={g.kind} gardas={g.gardas} /> : null)
                             }
                         </div>
                     </div>
@@ -80,7 +81,8 @@ export default function App() {
                         <h4>Karvidės</h4>
                         <div className="cows">
                             {
-                                ganykla.map(g => g.gardas === 'karvide' ? <Karve key={g.id} id={g.id} perbegimas={perbegimas} kind={g.kind} gardas={g.gardas} /> : null)
+                                ganykla.map(g => g.gardas === 'karvide' ? 
+                                <Karve key={g.id} id={g.id} perbegimas={perbegimas} kind={g.kind} gardas={g.gardas} /> : null)
                             }
                         </div>
                     </div>
