@@ -138,7 +138,6 @@ app.post('/login', (req, res) => {
             success: true,
             user: result[0]
         });
-
     });
 });
 
