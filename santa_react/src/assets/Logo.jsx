@@ -13,5 +13,5 @@ export default function Logo() {
             <img src={logo} className="logo react" alt="logo" />
             <img src={logo} className="logo react" alt="logo" />
         </div>
-    )
+    );
 };
