@@ -91,5 +91,5 @@ export default function MakePool() {
                 <button className="button27" onClick={saveArray}>Save Array</button>
             </div>
         </>
-    )
+    );
 };

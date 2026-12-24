@@ -10,5 +10,5 @@ export default function Nav() {
                 <li><Link href="makePool">Make Family Pool</Link></li>
             </ul>
         </nav>
-    )
+    );
 };
