@@ -41,7 +41,7 @@ export const Router = ({ children }) => {
 
     useEffect(_ => {
         setShowComponent(null);
-    }, [parameters, page])
+    }, [parameters, page]);
 
     return (
         <RouterContext.Provider value={{
@@ -53,6 +53,6 @@ export const Router = ({ children }) => {
             {showComponent === null ? children : <Wraper>{showComponentList[showComponent] ?? null}</Wraper>}
         </RouterContext.Provider>
     );
-}
+};
 
 export default RouterContext;

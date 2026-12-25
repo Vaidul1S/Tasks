@@ -82,5 +82,5 @@ export default function Santa() {
                 <h2 className="result">{pair}</h2>
             </div>
         </>
-    )
+    );
 };
