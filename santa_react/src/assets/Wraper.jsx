@@ -6,5 +6,5 @@ export default function Wraper({ children }) {
                 {children}
             </header>
         </div>
-    )
+    );
 };
