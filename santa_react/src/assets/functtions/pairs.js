@@ -38,7 +38,6 @@ function makeSecretSanta(pool) {
             }
             pairs.push([giver, receiver]);
         }
-
         if (valid) return pairs;
     }
 };
