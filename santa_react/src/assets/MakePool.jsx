@@ -54,7 +54,6 @@ export default function MakePool() {
                     onChange={e => famNumb(Number(e.target.value))}
                 />
             </div>
-
             <div className="fams">
                 {fams.map((fam, i) => (
                     <div key={i}>
