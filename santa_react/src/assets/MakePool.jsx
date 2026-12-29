@@ -7,7 +7,7 @@ export default function MakePool() {
     useEffect(_ => {
         if (!localStorage.getItem('families')) {
             localStorage.setItem('families', JSON.stringify(null));
-        }
+        };
     }, [setFams]);
 
     const famNumb = count => {
