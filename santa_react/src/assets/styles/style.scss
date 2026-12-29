@@ -43,7 +43,8 @@
     background-clip: text;
     color: transparent;
     background-color: #01bd01;
-    background-image: -webkit-linear-gradient(30deg, red 25%, transparent 25%, transparent 50%, red 50%, blue 75%, transparent 75%, transparent);
+    background-image: -webkit-linear-gradient(30deg, #ff0000 25%, transparent 25%,
+            transparent 50%, #ff0000 50%, #0000ff 75%, transparent 75%, transparent);
 }
 
 .formContainer {
