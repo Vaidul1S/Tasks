@@ -44,9 +44,7 @@ export default function Santa() {
         } else {
             pool.forEach(e => {
                 if (e.includes(ivestis)) {
-
                     setPair("Nešnipiniek!");
-
                 }
             });
         }
@@ -61,7 +59,6 @@ export default function Santa() {
             if (poolIndex == undefined) {
                 poolIndex = null;
             }
-
             localStorage.setItem('santa', JSON.stringify(poolIndex));
         }
         setName("");
