@@ -40,7 +40,7 @@ export default function MakePool() {
         } else {
             localStorage.setItem('families', JSON.stringify(fams));
             setFams([]);
-        }
+        };
     };
 
     return (
