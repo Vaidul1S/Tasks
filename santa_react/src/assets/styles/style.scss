@@ -33,7 +33,7 @@
 .h1 {
     font-size: 50px;
     color: white;
-    text-shadow: 2px -1px 5px #ff2549, 2px -1px 5px #273dff;
+    text-shadow: 2px -1px 5px C.$red, 2px -1px 5px C.$blue;
     margin: 30px 0;
 }
 
@@ -45,9 +45,9 @@
     background-size: 16px;
     background-clip: text;
     color: transparent;
-    background-color: #01bd01;
-    background-image: -webkit-linear-gradient(30deg, #ff2549 25%, transparent 25%,
-            transparent 50%, #ff2549 50%, #273dff 75%, transparent 75%, transparent);
+    background-color: C.$green;
+    background-image: -webkit-linear-gradient(30deg, C.$red 25%, transparent 25%,
+            transparent 50%, C.$red 50%, C.$blue 75%, transparent 75%, transparent);
 }
 
 .formContainer {
@@ -70,11 +70,11 @@
         color: white;
         font-size: 12px;
         margin: 1rem 0;
-        text-shadow: 2px -1px 5px #ff2549, 2px -1px 5px #273dff;
+        text-shadow: 2px -1px 5px C.$red, 2px -1px 5px C.$blue;
     }
 
     .result {
-        text-shadow: 2px -1px 5px #ff2549, 2px -1px 5px #273dff;
+        text-shadow: 2px -1px 5px C.$red, 2px -1px 5px C.$blue;
     }
 }
 
@@ -95,11 +95,11 @@
             font-size: 20px;
 
             a {
-                color: #273dff;
+                color: C.$blue;
 
                 &:hover {
-                    color: #ff2549;
-                    filter: drop-shadow(1em -1em 1em #273dff);
+                    color: C.$red;
+                    filter: drop-shadow(1em -1em 1em C.$blue);
                 }
             }
         }
