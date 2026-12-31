@@ -82,19 +82,20 @@
 
     ul {
         display: flex;
-        gap: 50px;
+        justify-content: space-between;
         flex-direction: row;
 
         li {
+            width: 33%;
             list-style: none;
-            font-size: 40px;
+            font-size: 20px;
 
             a {
                 color: white;
 
                 &:hover {
-                    color: pink;
-                    filter: drop-shadow(0 0 1em #d58df7aa);
+                    color: #ff002b;
+                    filter: drop-shadow(1em -1em 1em #001aff);
                 }
             }
         }
