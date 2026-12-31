@@ -74,7 +74,7 @@ export default function Santa() {
                 onChange={e => addName(e.target.value)}
             />
             <p className="text">Vardas turi būti iš didžiosios raidės ir su lietuviškom raidėm.</p>
-            <button type="submit" className="button27 green" onClick={_ => showPair(name)}>Rodyti</button>
+            <button type="submit" className="button27 blue" onClick={_ => showPair(name)}>Rodyti</button>
             <h2 className="result">{pair}</h2>
         </div>
     );

@@ -139,6 +139,16 @@
             transform: translateY(3px);
         }
     }
+
+    &.blue {
+        background-color: C.$blue;
+
+        &:hover {
+            background-color: color.adjust(C.$blue, $lightness: -5%);
+            box-shadow: #00000040 0 8px 15px;
+            transform: translateY(3px);
+        }
+    }
 }
 
 .button42 {
