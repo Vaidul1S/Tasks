@@ -1,3 +1,6 @@
+@use "sass:color";
+@use 'colors.scss' as C;
+
 @font-face {
     font-family: 'RougeScript';
     src: url(../fonts/RougeScript.ttf);
@@ -28,9 +31,10 @@
 }
 
 .h1 {
-    font-size: 80px;
+    font-size: 50px;
     color: white;
-    margin: 0 10px;
+    text-shadow: 2px -1px 5px #ff2549, 2px -1px 5px #273dff;
+    margin: 30px 0;
 }
 
 .xmas {
@@ -42,8 +46,8 @@
     background-clip: text;
     color: transparent;
     background-color: #01bd01;
-    background-image: -webkit-linear-gradient(30deg, #ff0000 25%, transparent 25%,
-            transparent 50%, #ff0000 50%, #0000ff 75%, transparent 75%, transparent);
+    background-image: -webkit-linear-gradient(30deg, #ff2549 25%, transparent 25%,
+            transparent 50%, #ff2549 50%, #273dff 75%, transparent 75%, transparent);
 }
 
 .formContainer {
@@ -66,11 +70,11 @@
         color: white;
         font-size: 12px;
         margin: 1rem 0;
-        text-shadow: 2px -1px 5px #ff0000, 2px -1px 5px #0000ff;
+        text-shadow: 2px -1px 5px #ff2549, 2px -1px 5px #273dff;
     }
 
     .result {
-        text-shadow: 2px -1px 5px #ff0000, 2px -1px 5px #0000ff;
+        text-shadow: 2px -1px 5px #ff2549, 2px -1px 5px #273dff;
     }
 }
 
@@ -91,11 +95,11 @@
             font-size: 20px;
 
             a {
-                color: white;
+                color: #273dff;
 
                 &:hover {
-                    color: #ff002b;
-                    filter: drop-shadow(1em -1em 1em #001aff);
+                    color: #ff2549;
+                    filter: drop-shadow(1em -1em 1em #273dff);
                 }
             }
         }
