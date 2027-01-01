@@ -86,7 +86,7 @@ export default function MakePool() {
             </div>
             <div >
                 <h3>Resulting Array:</h3>
-                <pre>{JSON.stringify(fams)}</pre>
+                <pre className="text">{JSON.stringify(fams)}</pre>
                 <button className="button27" onClick={saveArray}>Save Array</button>
             </div>
         </>
