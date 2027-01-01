@@ -1,7 +1,6 @@
 import Link from "./Link";
 
 export default function Nav() {
-
     return (
         <nav className="top-menu">
             <ul>
